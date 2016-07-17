@@ -25,3 +25,8 @@ Planned states of the game can be viewed in the following diagram. Blue labels i
 * **F3** - Just after saving game completed.
 * **G1** - If game is over during GAME.
 * **G2** - If any key pressed during GAME OVER screen.
+
+### Versions
+
+* **v0.1** Implementation of basic framework,
+* **v0.2** Fly through solar/stellar system with your ship.
